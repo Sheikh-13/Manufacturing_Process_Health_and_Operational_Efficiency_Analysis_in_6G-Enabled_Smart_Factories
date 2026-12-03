@@ -1,0 +1,2 @@
+# Manufacturing_Process_Health_and_Operational_Efficiency_Analysis_in_6G-Enabled_Smart_Factories
+This project is under development.
