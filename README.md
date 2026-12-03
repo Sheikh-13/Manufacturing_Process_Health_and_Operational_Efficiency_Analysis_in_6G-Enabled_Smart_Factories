@@ -152,8 +152,8 @@ Interactive charts powered by Plotly:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/Sheikh-13/<your-repository-name>.git
-cd <your-repository-name>
+git clone https://github.com/Sheikh-13/Manufacturing_Process_Health_and_Operational_Efficiency_Analysis_in_6G-Enabled_Smart_Factories.git
+cd Manufacturing_Process_Health_and_Operational_Efficiency_Analysis_in_6G-Enabled_Smart_Factories
 ```
 
 ---
@@ -219,13 +219,6 @@ Interactive Dashboard
 
 ---
 
-## 📦 Project Deliverables
-
-- 🖥️ Streamlit dashboard (live analytics)
-- 📄 Research paper (EDA, insights, recommendations)
-- 📝 Executive summary for government stakeholders
-
----
 
 ## 📸 Snapshots
 
